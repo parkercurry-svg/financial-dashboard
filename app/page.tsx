@@ -146,7 +146,7 @@ export default function FinancialDashboardMockup() {
     extraMortgagePayment={extraMortgagePayment}
     setExtraMortgagePayment={setExtraMortgagePayment}
 
-    projectedYearsToFI={projectedYearsToFI}
+  
   />
 
 </div>
