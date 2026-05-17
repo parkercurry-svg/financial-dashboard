@@ -137,16 +137,15 @@ export default function FinancialDashboardMockup() {
   />
 
   <OpportunityCostEngine
-    monthlySavings={monthlySavings}
-    setMonthlySavings={setMonthlySavings}
-
-    investmentReturn={investmentReturn}
-    setInvestmentReturn={setInvestmentReturn}
-
-    extraMortgagePayment={extraMortgagePayment}
-    setExtraMortgagePayment={setExtraMortgagePayment}
-
-  />
+  monthlySavings={monthlySavings}
+  setMonthlySavings={setMonthlySavings}
+  investmentReturn={investmentReturn}
+  setInvestmentReturn={setInvestmentReturn}
+  extraMortgagePayment={extraMortgagePayment}
+  setExtraMortgagePayment={setExtraMortgagePayment}
+  currentInvestments={netWorth}
+  fireTarget={fireTarget4}
+/>
 
 </div>
 
@@ -269,3 +268,5 @@ export default function FinancialDashboardMockup() {
     </div>
   )
 }
+
+
